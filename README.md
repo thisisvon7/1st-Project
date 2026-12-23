@@ -1,4 +1,6 @@
-# Amazon to Pinterest Ad Automation (Make.com)
+# Amazon to Pinterest Ad Automation (Make.com) 
+STATUS: in development, this project  is a working progress and I'm building it step by step 
+
 A Make.com automation that pulls product data from Amazon, turns each product into a Pinterest-ready image ad, and publishes it as a pin that links back to the product.
 What it does
 1.  Reads a list of product ASINs from a Google Sheet.
